@@ -1,0 +1,7 @@
+{
+  "name": "Growth Ops - Future-Proof Operations",
+  "description": "A high-performance institutional website for Growth Ops, featuring immersive 3D graphics, reactive animations, and futuristic corporate aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
